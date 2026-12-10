@@ -62,7 +62,7 @@ export default function Hero() {
       </h1>
       <div className="mt-10 flex flex-col justify-between gap-8 md:flex-row md:items-end">
         <p className="hero-fade max-w-md text-lg text-muted">
-          Frontend developer and MERN-stack developer in Nigeria. I build fast, animated websites and full-stack apps.
+          Hire CanDid, a JavaScript and MERN-stack web developer in Nigeria, for fast, animated websites and full-stack apps built with React, Next.js and Node.js
         </p>
         <div className="hero-fade flex gap-4">
           <Magnetic>

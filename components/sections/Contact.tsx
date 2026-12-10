@@ -9,6 +9,7 @@ export default function Contact() {
     { label: "X", href: site.links.x },
   ].filter((s) => s.href);
 
+  let date = new Date().getFullYear()
   return (
     <footer id="contact" className="px-6 pb-10 pt-32 md:px-12 md:pt-48">
       <h2 className="mb-12 max-w-4xl font-display text-6xl font-semibold leading-[0.95] tracking-tighter md:text-[8vw]">
@@ -32,7 +33,7 @@ export default function Contact() {
             </li>
           ))}
         </ul>
-        <p className="text-muted">© 2026 {site.name}. Designed and built by me.</p>
+        <p className="text-muted">© {date} {site.name}. Designed and built by me.</p>
       </div>
     </footer>
   );

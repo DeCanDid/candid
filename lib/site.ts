@@ -5,7 +5,7 @@ export const site = {
   // Replace with your real domain when you have one (no trailing slash).
   url: "https://your-domain.com",
   description:
-    "CanDid is a web developer, frontend developer and MERN-stack developer in Nigeria, building fast, animated websites and full-stack apps with Next.js, Node.js and MongoDB.",
+    "Hire CanDid, a JavaScript and MERN-stack web developer in Nigeria, for fast, animated websites and full-stack apps built with React, Next.js and Node.js.",
   keywords: [
     "web developer",
     "frontend developer",
@@ -23,7 +23,7 @@ export const site = {
     x: "", // Add your X link here and it will appear automatically.
   },
   about:
-    "I'm CanDid, a web developer who builds fast, good-looking websites and full-stack apps for businesses and organisations. I care most about the frontend: layout, motion and performance. I also build the backend with Node, Express and MongoDB, so a project can go from idea to live site with one person.",
+    "I'm CanDid, a web developer who builds fast, good-looking websites and full-stack apps for businesses and organisations. I care most about the frontend: layout, motion and performance. I also build the backend with Node, Express, Sepabase, and MongoDB, so a project can go from idea to live site with one person.",
 };
 
 export type Project = {
@@ -50,6 +50,13 @@ export const projects: Project[] = [
     url: "https://livingsustainablyhereanthology.com",
   },
   {
+  title: "Cosmic Defender",
+  description:
+    "A browser space shooter where you defend the galaxy from alien invaders. Dodge, shoot, and chase a high score, with keyboard and touch controls.",
+  stack: ["JavaScript", "HTML and CSS"],
+  url: "https://cosmic-defender-firee.netlify.app",
+},
+  {
     title: "School management system",
     description:
       "A platform for running a school day to day. Currently in development.",
@@ -60,6 +67,6 @@ export const projects: Project[] = [
 
 export const skillGroups = [
   { name: "Frontend", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Bootstrap 5", "HTML and CSS"] },
-  { name: "Backend", items: ["Node.js", "Express", "MongoDB", "REST APIs"] },
+  { name: "Backend", items: ["Node.js", "Express", "MongoDB", "Supabase", "REST APIs"] },
   { name: "Motion and 3D", items: ["GSAP", "Three.js", "React Three Fiber"] },
 ];
